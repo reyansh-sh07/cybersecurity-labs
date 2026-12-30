@@ -1,8 +1,17 @@
 # Linux Fundamentals
 
+## Overview
+
+A foundational Linux exercise covering user identity, filesystem navigation, and basic system identification.
+
 **Section:** Foundations  
 **Focus:** User identity, filesystem navigation, and system identification
 
+
+## Tools Used
+
+- Ubuntu / WSL2 terminal
+- Bash and core Linux commands
 ## Objective
 
 Practise essential Linux commands for identifying the current user, exploring the filesystem, and inspecting user and system information.

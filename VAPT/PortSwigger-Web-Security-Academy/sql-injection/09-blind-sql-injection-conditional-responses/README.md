@@ -1,5 +1,9 @@
 # Lab 09 — Blind SQL Injection with Conditional Responses
 
+## Overview
+
+Use a blind SQL injection vulnerability to determine the administrator's password by observing whether the application returns a recognizable response when an injected SQL condition is true.
+
 **Category:** SQL Injection  
 **Technique:** Blind SQL Injection — Conditional Responses  
 **Status:** Solved
@@ -7,6 +11,11 @@
 ## Objective
 
 Use a blind SQL injection vulnerability to determine the administrator's password by observing whether the application returns a recognizable response when an injected SQL condition is true.
+
+## Tools Used
+
+- Burp Suite (HTTP request inspection and testing)
+- Web browser (interacting with the lab and confirming completion)
 
 ## My Approach
 
@@ -34,7 +43,7 @@ This tests whether the first character of the administrator's password is `a`. T
 - `SUBSTRING()` can be used to infer a value character by character.
 - The vulnerable input was the analytics `TrackingId` cookie.
 
-## Remediation
+## How to Prevent It
 
 - Use parameterized queries / prepared statements instead of concatenating untrusted input into SQL.
 - Treat analytics cookies and other client-controlled values as untrusted input.

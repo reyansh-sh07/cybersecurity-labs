@@ -1,5 +1,9 @@
 # Lab 11 — Blind SQL Injection with Time Delays
 
+## Overview
+
+Exploit a blind SQL injection vulnerability by causing a database-side time delay and use the delay as evidence that the injected expression is being executed.
+
 **Category:** SQL Injection  
 **Technique:** Blind SQL Injection — Time-Based  
 **Status:** Solved
@@ -7,6 +11,11 @@
 ## Objective
 
 Exploit a blind SQL injection vulnerability by causing a database-side time delay and use the delay as evidence that the injected expression is being executed.
+
+## Tools Used
+
+- Burp Suite (HTTP request inspection and testing)
+- Web browser (interacting with the lab and confirming completion)
 
 ## My Approach
 
@@ -28,7 +37,7 @@ TrackingId=x'||pg_sleep(10)--
 - The delay can confirm query execution without relying on response content.
 - The `pg_sleep()` function is PostgreSQL-specific.
 
-## Remediation
+## How to Prevent It
 
 - Use parameterized queries / prepared statements.
 - Treat tracking cookies as untrusted input.

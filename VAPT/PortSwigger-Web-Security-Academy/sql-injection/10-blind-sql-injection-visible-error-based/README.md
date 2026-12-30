@@ -1,5 +1,9 @@
 # Lab 10 — Blind SQL Injection with Visible Error-Based Responses
 
+## Overview
+
+Exploit a blind SQL injection vulnerability in the `TrackingId` cookie to leak the administrator's username and password through database error messages, then log in as the administrator.
+
 **Category:** SQL Injection  
 **Technique:** Blind SQL Injection — Error-Based  
 **Status:** Solved
@@ -7,6 +11,11 @@
 ## Objective
 
 Exploit a blind SQL injection vulnerability in the `TrackingId` cookie to leak the administrator's username and password through database error messages, then log in as the administrator.
+
+## Tools Used
+
+- Burp Suite (HTTP request inspection and testing)
+- Web browser (interacting with the lab and confirming completion)
 
 ## How I Approached It
 
@@ -46,7 +55,7 @@ The database error response exposed the selected value, which I used to log in a
 - `CAST()` can cause conversion errors that reveal information in a vulnerable application.
 - Limiting a subquery to one row makes the extraction predictable when multiple records exist.
 
-## Remediation
+## How to Prevent It
 
 - Use parameterized queries / prepared statements instead of concatenating untrusted input into SQL.
 - Do not expose raw database errors to users; log detailed errors server-side.

@@ -1,8 +1,17 @@
 # 08 — UNION Attack: Retrieving Multiple Values in a Single Column
 
+## Overview
+
+Use a UNION-based SQL injection to retrieve multiple values through a single text-compatible column by concatenating fields from another database table.
+
 ## Objective
 
 Use a UNION-based SQL injection to retrieve multiple values through a single text-compatible column by concatenating fields from another database table.
+
+## Tools Used
+
+- Burp Suite (HTTP request inspection and testing)
+- Web browser (interacting with the lab and confirming completion)
 
 ## My Approach
 
@@ -26,7 +35,7 @@ The application incorporated user-controlled category input into a SQL query wit
 - When only one column can display text, multiple values can be concatenated into a single output.
 - SQL concatenation syntax varies between database systems.
 
-## Remediation
+## How to Prevent It
 
 - Use parameterized queries / prepared statements.
 - Avoid concatenating untrusted input into SQL query strings.

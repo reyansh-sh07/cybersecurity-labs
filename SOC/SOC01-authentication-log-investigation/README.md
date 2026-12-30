@@ -1,5 +1,9 @@
 # SOC01 — SSH Authentication Log Investigation
 
+## Overview
+
+A self-designed SOC investigation using synthetic SSH authentication logs to practise log triage and evidence-based assessment.
+
 <em>First self-designed SOC investigation using a self-generated synthetic dataset.</em>
 
 ## Project Disclosure
@@ -8,6 +12,12 @@
 
 This was my first SOC-style investigation project. I designed the exercise and used GPT as a learning assistant while developing the dataset, exploring Linux commands, and reviewing my initial analysis. The observations and conclusions below are based on the displayed synthetic log sample.
 
+
+## Tools Used
+
+- Ubuntu terminal / WSL
+- Bash (`grep`, `awk`, `sort`, `uniq`, `wc`)
+- Synthetic `auth.log` dataset
 ## Scenario
 
 A Linux server's SSH authentication log contains a mixture of successful and failed login attempts. The task is to identify unusual authentication patterns, prioritise source IP addresses for investigation, and decide what additional evidence a SOC analyst should collect before concluding that an account has been compromised.

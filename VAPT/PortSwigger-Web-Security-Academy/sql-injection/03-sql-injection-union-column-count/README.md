@@ -1,5 +1,9 @@
 # SQL Injection — UNION Attack: Determining the Number of Columns
 
+## Overview
+
+Determine how many columns the original SQL query returns by testing a UNION-based injection in the product-category filter.
+
 **Platform:** PortSwigger Web Security Academy  
 **Category:** SQL Injection  
 **Status:** Solved
@@ -7,6 +11,11 @@
 ## Objective
 
 Determine how many columns the original SQL query returns by testing a UNION-based injection in the product-category filter.
+
+## Tools Used
+
+- Burp Suite (request inspection and testing)
+- Web browser (interacting with the lab and confirming completion)
 
 ## My Approach
 
@@ -26,7 +35,7 @@ The vulnerable category parameter was inserted into the SQL query without safe p
 - `NULL` values can help test column compatibility without knowing each column's data type.
 - A successful response is evidence of behavior; confirm the finding with the lab's completion state.
 
-## How I Would Prevent It
+## How to Prevent It
 
 - Use parameterized queries / prepared statements.
 - Never build SQL query strings by concatenating user input.

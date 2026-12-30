@@ -1,5 +1,9 @@
 # SQL Injection — WHERE Clause Allowing Retrieval of Hidden Data
 
+## Overview
+
+Check whether the product-category filter could be manipulated with SQL injection, then use the flaw to reveal products that the application normally hides.
+
 **Platform:** PortSwigger Web Security Academy  
 **Category:** SQL Injection  
 **Status:** Solved  
@@ -8,6 +12,11 @@
 ## Objective
 
 Check whether the product-category filter could be manipulated with SQL injection, then use the flaw to reveal products that the application normally hides.
+
+## Tools Used
+
+- Burp Suite (request inspection and testing)
+- Web browser (interacting with the lab and confirming completion)
 
 ## My Approach
 
@@ -37,7 +46,7 @@ This is an illustrative query, not the application's confirmed source code.
 - Boolean logic can change the result set when input is improperly included in a SQL query.
 - SQL injection can expose data that the application intended to hide.
 
-## How I Would Prevent It
+## How to Prevent It
 
 - Use parameterized queries or prepared statements so input is treated as data, not SQL.
 - Avoid constructing queries by concatenating user-controlled strings.

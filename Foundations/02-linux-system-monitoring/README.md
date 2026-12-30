@@ -1,8 +1,17 @@
 # Linux System Resource Monitoring
 
+## Overview
+
+A practical Linux exercise covering CPU, memory, storage, uptime, and process inspection.
+
 **Section:** Foundations  
 **Focus:** CPU, memory, storage, uptime, and process inspection
 
+
+## Tools Used
+
+- Ubuntu / WSL2 terminal
+- Bash and core Linux monitoring commands
 ## Objective
 
 Practise commands for checking available CPU resources, memory and swap usage, filesystem capacity, system uptime, and running processes.

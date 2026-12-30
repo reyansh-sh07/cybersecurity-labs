@@ -1,5 +1,9 @@
 # Unprotected Admin Functionality
 
+## Overview
+
+The goal of this lab was to find the admin panel and delete the user carlos. At first, I had no idea where the admin panel was. There was no visible link or button that took me to it, so I started exploring the website and looking for clues.
+
 **Platform:** PortSwigger Web Security Academy  
 **Topic:** Access Control  
 **Status:** Solved
@@ -9,6 +13,11 @@
 The goal of this lab was to find the admin panel and delete the user carlos.
 
 At first, I had no idea where the admin panel was. There was no visible link or button that took me to it, so I started exploring the website and looking for clues.
+
+## Tools Used
+
+- Web browser (interacting with the lab and verifying the result)
+- Burp Suite / browser Developer Tools (request inspection, where used in the documented workflow)
 
 ## How I approached the lab
 
@@ -100,7 +109,7 @@ The website was relying on the admin URL being unknown instead of properly prote
 
 This is sometimes confused with **security through obscurity**. It means assuming something is safe just because people do not know where to find it. But hiding a URL is not the same as securing it.
 
-## What I learned from this lab
+## What I Learned
 
 1. Exploring a website and observing URL patterns can help me understand how its pages work.
 2. robots.txt can reveal paths that are not linked anywhere on the website.
@@ -108,7 +117,7 @@ This is sometimes confused with **security through obscurity**. It means assumin
 4. I should try accessing interesting endpoints directly and check whether the application properly restricts them.
 5. Admin functionality must be protected on the server. Hiding the admin link or URL is not enough.
 
-## How could this be prevented?
+## How to Prevent It
 
 If I were securing an application like this, I would:
 

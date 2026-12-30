@@ -1,5 +1,9 @@
 # 2FA Simple Bypass
 
+## Overview
+
+Access the lab account belonging to `carlos` without completing the second authentication factor.
+
 **Platform:** PortSwigger Web Security Academy  
 **Topic:** Authentication — Multi-Factor Authentication (2FA) Bypass  
 **Status:** Solved
@@ -7,6 +11,11 @@
 ## Objective
 
 Access the lab account belonging to `carlos` without completing the second authentication factor.
+
+## Tools Used
+
+- Web browser (interacting with the lab and verifying the result)
+- Burp Suite / browser Developer Tools (request inspection, where used in the documented workflow)
 
 ## Methodology
 
@@ -40,7 +49,7 @@ The observed behaviour is consistent with an authentication-state or access-cont
 
 The server must maintain a distinct, incomplete-authentication state after password verification and must not authorize protected resources until the second factor has been validated.
 
-## How to prevent this vulnerability
+## How to Prevent It
 
 - Treat password verification and 2FA verification as separate authentication stages.
 - Do not issue a fully authenticated session until all required factors have been validated.

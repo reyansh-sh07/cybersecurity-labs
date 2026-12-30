@@ -1,5 +1,9 @@
 # SQL Injection — Database Version Disclosure (MySQL / Microsoft)
 
+## Overview
+
+Use the vulnerable category filter to identify the database platform and retrieve its version information. This lab focused on adapting the UNION-based approach to the database syntax supported by the target.
+
 **Platform:** PortSwigger Web Security Academy  
 **Category:** SQL Injection  
 **Status:** Solved
@@ -7,6 +11,11 @@
 ## Objective
 
 Use the vulnerable category filter to identify the database platform and retrieve its version information. This lab focused on adapting the UNION-based approach to the database syntax supported by the target.
+
+## Tools Used
+
+- Burp Suite (request inspection and testing)
+- Web browser (interacting with the lab and confirming completion)
 
 ## My Approach
 
@@ -29,7 +38,7 @@ The version expression was specific to the database syntax used in this lab. Ret
 - Database-specific syntax matters; a technique that works for one DBMS may not work for another.
 - A normal-looking response page can expose backend details through an injectable query.
 
-## How I Would Prevent It
+## How to Prevent It
 
 - Use prepared statements / parameterized queries so input cannot become SQL syntax.
 - Avoid directly concatenating request parameters into query strings.

@@ -1,5 +1,9 @@
 # User ID Controlled by Request Parameter
 
+## Overview
+
+The goal was to access the account belonging to `carlos`, retrieve his API key, and submit it as the lab solution. The lab description explicitly identified a **horizontal privilege escalation** vulnerability on the user account page. It also provided credentials for a normal account: - **Username:** `wiener` - **Password:** `peter`
+
 **Platform:** PortSwigger Web Security Academy  
 **Topic:** Access Control — Horizontal Privilege Escalation  
 **Difficulty:** Apprentice  
@@ -13,6 +17,11 @@ The lab description explicitly identified a **horizontal privilege escalation** 
 
 - **Username:** `wiener`
 - **Password:** `peter`
+
+## Tools Used
+
+- Web browser (interacting with the lab and verifying the result)
+- Burp Suite / browser Developer Tools (request inspection, where used in the documented workflow)
 
 ## How I approached the lab
 
@@ -79,7 +88,7 @@ This is an example of:
 - **Horizontal Privilege Escalation:** one ordinary user accessed another ordinary user's account.
 - **Insecure Direct Object Reference (IDOR):** a user-controlled object identifier was accepted without a sufficient authorization check.
 
-## What I learned from this lab
+## What I Learned
 
 1. URL parameters can control which records or resources an application retrieves.
 2. A valid identifier does not mean the current user is authorized to access the corresponding resource.
@@ -87,7 +96,7 @@ This is an example of:
 4. Authentication and authorization are different: being logged in does not automatically grant access to every user's data.
 5. The server must verify resource ownership or permissions on every request.
 
-## How could this be prevented?
+## How to Prevent It
 
 - Derive the current user's identity from the authenticated server-side session instead of trusting a client-supplied user ID for self-service account pages.
 - Enforce object-level authorization on every request that accesses or modifies a user's data.

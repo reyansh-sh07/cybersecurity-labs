@@ -1,8 +1,17 @@
 # SQL Injection — Login Bypass
 
+## Overview
+
+Test whether SQL injection in the login form could change the authentication query and allow access without valid credentials.
+
 ## Objective
 
 Test whether SQL injection in the login form could change the authentication query and allow access without valid credentials.
+
+## Tools Used
+
+- Burp Suite (request inspection and testing)
+- Web browser (interacting with the lab and confirming completion)
 
 ## My Approach
 
@@ -23,7 +32,7 @@ The input was therefore influencing the authentication logic instead of being tr
 - Burp Repeater makes it easier to isolate a request and observe how small input changes affect the response.
 - SQL injection can affect authentication and account access—not only the data displayed on a page.
 
-## How I Would Prevent It
+## How to Prevent It
 
 - Use parameterized queries / prepared statements so user input is data, not executable SQL.
 - Avoid concatenating input directly into SQL statements.

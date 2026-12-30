@@ -1,5 +1,9 @@
 # Password Reset Broken Logic
 
+## Overview
+
+Reset the password for the lab user `carlos` through a flaw in the password-reset workflow, then verify access to the account.
+
 **Platform:** PortSwigger Web Security Academy  
 **Topic:** Authentication — Password Reset Logic Flaw / Account Takeover  
 **Difficulty:** Apprentice  
@@ -7,6 +11,11 @@
 
 ## Objective
 Reset the password for the lab user `carlos` through a flaw in the password-reset workflow, then verify access to the account.
+
+## Tools Used
+
+- Web browser (interacting with the lab and verifying the result)
+- Burp Suite / browser Developer Tools (request inspection, where used in the documented workflow)
 
 ## Initial exploration
 I first logged in with the provided `wiener` account and searched for a password-reset option. I could not find it because the application exposed **Forgot password** only while logged out. After logging out, I could access the reset workflow and request a reset for `wiener`.
@@ -30,7 +39,7 @@ The password-reset endpoint did not correctly enforce the reset token and its as
 ## Security impact
 This flaw can result in **account takeover**. An attacker may be able to set a new password for another user's account without knowing the existing password or possessing a valid reset token.
 
-## How to prevent this vulnerability
+## How to Prevent It
 - Require a cryptographically random reset token.
 - Validate the token server-side on every password-reset attempt.
 - Bind each token to one specific account.

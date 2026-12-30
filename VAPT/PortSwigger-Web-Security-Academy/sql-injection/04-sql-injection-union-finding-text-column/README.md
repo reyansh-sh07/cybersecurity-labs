@@ -1,5 +1,9 @@
 # SQL Injection — UNION Attack: Finding a Column Containing Text
 
+## Overview
+
+Identify which column in the original query can display text, then use a UNION query to return the lab-provided string.
+
 **Platform:** PortSwigger Web Security Academy  
 **Category:** SQL Injection  
 **Status:** Solved
@@ -7,6 +11,11 @@
 ## Objective
 
 Identify which column in the original query can display text, then use a UNION query to return the lab-provided string.
+
+## Tools Used
+
+- Burp Suite (request inspection and testing)
+- Web browser (interacting with the lab and confirming completion)
 
 ## My Approach
 
@@ -25,7 +34,7 @@ A UNION-based injection must match the original query's column count and use com
 - A supplied marker string makes it easier to identify the text-compatible output position.
 - Verify the impact with the lab completion state.
 
-## How I Would Prevent It
+## How to Prevent It
 
 - Use parameterized queries / prepared statements.
 - Avoid concatenating request parameters into SQL.

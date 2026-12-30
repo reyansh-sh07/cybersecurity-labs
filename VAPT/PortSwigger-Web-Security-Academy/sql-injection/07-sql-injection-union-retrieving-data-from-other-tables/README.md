@@ -1,8 +1,17 @@
 # 07 — UNION Attack: Retrieving Data from Other Tables
 
+## Overview
+
+Use a UNION-based SQL injection vulnerability in the product-category filter to retrieve data from another database table.
+
 ## Objective
 
 Use a UNION-based SQL injection vulnerability in the product-category filter to retrieve data from another database table.
+
+## Tools Used
+
+- Burp Suite (HTTP request inspection and testing)
+- Web browser (interacting with the lab and confirming completion)
 
 ## My Approach
 
@@ -25,7 +34,7 @@ The application incorporated user-controlled category input into a SQL query wit
 - UNION-based injection requires matching the original query's column count and compatible data types.
 - If a query is injectable, its impact may extend beyond the original table or feature to other accessible tables.
 
-## Remediation
+## How to Prevent It
 
 - Use parameterized queries / prepared statements.
 - Do not concatenate untrusted input into SQL query strings.

@@ -1,5 +1,9 @@
 # User Role Controlled by Request Parameter
 
+## Overview
+
+The goal of this lab was to access the admin panel and delete the user `carlos`. Unlike the previous lab, this time the description already gave me the admin panel path: `/admin`. It also provided login credentials for a normal user: - **Username:** `wiener` - **Password:** `peter` The interesting part was that the lab mentioned a *forgeable cookie*. I didn't know exactly how that worked yet, so I started by logging in and inspecting what the browser was storing.
+
 **Platform:** PortSwigger Web Security Academy  
 **Topic:** Access Control — Privilege Escalation  
 **Difficulty:** Apprentice  
@@ -15,6 +19,11 @@ Unlike the previous lab, this time the description already gave me the admin pan
 - **Password:** `peter`
 
 The interesting part was that the lab mentioned a *forgeable cookie*. I didn't know exactly how that worked yet, so I started by logging in and inspecting what the browser was storing.
+
+## Tools Used
+
+- Web browser (interacting with the lab and verifying the result)
+- Burp Suite / browser Developer Tools (request inspection, where used in the documented workflow)
 
 ## How I approached the lab
 
@@ -84,7 +93,7 @@ This is an example of **Broken Access Control** and **vertical privilege escalat
 - **Vertical privilege escalation:** a normal user gains permissions meant for a more privileged user, such as an administrator.
 - **Cookie tampering:** changing a cookie value to test whether the application trusts it.
 
-## What I learned from this lab
+## What I Learned
 
 1. Developer Tools can help me understand what information the browser sends to an application.
 2. The Network tab helps inspect requests and responses, while the Storage tab lets me inspect browser-stored cookies.
@@ -92,7 +101,7 @@ This is an example of **Broken Access Control** and **vertical privilege escalat
 4. A normal user should not become an administrator just by changing a value such as `Admin=false` to `Admin=true`.
 5. Access control must be checked by the server, not decided only by a client-controlled value.
 
-## How could this be prevented?
+## How to Prevent It
 
 If I were securing an application like this, I would:
 

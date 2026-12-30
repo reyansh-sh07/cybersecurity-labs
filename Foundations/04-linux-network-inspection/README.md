@@ -1,8 +1,17 @@
 # Linux Network Interface and Socket Inspection
 
+## Overview
+
+A Linux network-inspection exercise covering interfaces, IP addresses, routing, and listening sockets.
+
 **Section:** Foundations  
 **Focus:** Network interfaces, IP addressing, routing tables, and listening sockets
 
+
+## Tools Used
+
+- Ubuntu / WSL2 terminal
+- Linux networking utilities (`ip`, `ss`)
 ## Objective
 
 Understand how to inspect the network configuration of a Linux system, identify its active network interfaces and IP addresses, view the routing table, and examine TCP/UDP sockets.

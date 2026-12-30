@@ -1,8 +1,17 @@
 # SQL Injection — Database Version Disclosure (Oracle)
 
+## Overview
+
+Identify the database platform and retrieve its version information through a UNION-based SQL injection in the product-category filter.
+
 ## Objective
 
 Identify the database platform and retrieve its version information through a UNION-based SQL injection in the product-category filter.
+
+## Tools Used
+
+- Burp Suite (request inspection and testing)
+- Web browser (interacting with the lab and confirming completion)
 
 ## My Approach
 
@@ -25,7 +34,7 @@ Oracle exposes database version information through the `v$version` view. Becaus
 - SQL syntax and system views vary by database, so identifying the database platform matters.
 - The application's response can reveal information even when the page looks like a normal product listing.
 
-## How I Would Prevent It
+## How to Prevent It
 
 - Use parameterized queries / prepared statements.
 - Avoid building SQL statements through string concatenation.

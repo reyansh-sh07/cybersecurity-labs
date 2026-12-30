@@ -1,8 +1,17 @@
 # Linux File Permissions
 
+## Overview
+
+A foundational Linux exercise covering file metadata, permission modes, permission changes, and cleanup.
+
 **Section:** Foundations  
 **Focus:** File metadata, permission modes, changing permissions, and file removal
 
+
+## Tools Used
+
+- Ubuntu / WSL2 terminal
+- Bash (`touch`, `ls`, `stat`, `chmod`, `rm`)
 ## Objective
 
 Practise creating a file, inspecting its permissions and metadata, changing its permission mode with `chmod`, and removing it.
