@@ -2,7 +2,7 @@
 
 ## Overview
 
-Access the lab account belonging to `carlos` without completing the second authentication factor.
+A practical authentication lab testing whether a pending two-factor authentication challenge is enforced before account access.
 
 **Platform:** PortSwigger Web Security Academy  
 **Topic:** Authentication — Multi-Factor Authentication (2FA) Bypass  
@@ -14,8 +14,7 @@ Access the lab account belonging to `carlos` without completing the second authe
 
 ## Tools Used
 
-- Web browser (interacting with the lab and verifying the result)
-- Burp Suite / browser Developer Tools (request inspection, where used in the documented workflow)
+- Web browser (login flow, page refresh, and account-access verification)
 
 ## Methodology
 

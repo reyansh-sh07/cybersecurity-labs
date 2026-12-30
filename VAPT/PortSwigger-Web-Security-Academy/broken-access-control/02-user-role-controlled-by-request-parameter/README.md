@@ -2,7 +2,7 @@
 
 ## Overview
 
-The goal of this lab was to access the admin panel and delete the user `carlos`. Unlike the previous lab, this time the description already gave me the admin panel path: `/admin`. It also provided login credentials for a normal user: - **Username:** `wiener` - **Password:** `peter` The interesting part was that the lab mentioned a *forgeable cookie*. I didn't know exactly how that worked yet, so I started by logging in and inspecting what the browser was storing.
+A privilege-escalation lab testing whether a client-controlled role cookie is trusted for administrator authorization.
 
 **Platform:** PortSwigger Web Security Academy  
 **Topic:** Access Control — Privilege Escalation  
@@ -22,8 +22,8 @@ The interesting part was that the lab mentioned a *forgeable cookie*. I didn't k
 
 ## Tools Used
 
-- Web browser (interacting with the lab and verifying the result)
-- Burp Suite / browser Developer Tools (request inspection, where used in the documented workflow)
+- Web browser Developer Tools (Network and Storage tabs)
+- Web browser (admin access and lab completion verification)
 
 ## How I approached the lab
 

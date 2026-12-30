@@ -2,7 +2,7 @@
 
 ## Overview
 
-The goal of this lab was to find the admin panel and delete the user carlos. At first, I had no idea where the admin panel was. There was no visible link or button that took me to it, so I started exploring the website and looking for clues.
+A broken access-control lab testing whether an unlinked administrator endpoint is protected from unauthorised access.
 
 **Platform:** PortSwigger Web Security Academy  
 **Topic:** Access Control  
@@ -16,8 +16,7 @@ At first, I had no idea where the admin panel was. There was no visible link or 
 
 ## Tools Used
 
-- Web browser (interacting with the lab and verifying the result)
-- Burp Suite / browser Developer Tools (request inspection, where used in the documented workflow)
+- Web browser (site exploration, `robots.txt`, and direct endpoint access)
 
 ## How I approached the lab
 

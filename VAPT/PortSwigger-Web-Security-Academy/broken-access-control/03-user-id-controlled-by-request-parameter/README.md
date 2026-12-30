@@ -2,7 +2,7 @@
 
 ## Overview
 
-The goal was to access the account belonging to `carlos`, retrieve his API key, and submit it as the lab solution. The lab description explicitly identified a **horizontal privilege escalation** vulnerability on the user account page. It also provided credentials for a normal account: - **Username:** `wiener` - **Password:** `peter`
+An IDOR lab testing whether changing a user identifier exposes another user's account information.
 
 **Platform:** PortSwigger Web Security Academy  
 **Topic:** Access Control — Horizontal Privilege Escalation  
@@ -20,8 +20,7 @@ The lab description explicitly identified a **horizontal privilege escalation** 
 
 ## Tools Used
 
-- Web browser (interacting with the lab and verifying the result)
-- Burp Suite / browser Developer Tools (request inspection, where used in the documented workflow)
+- Web browser (account-page navigation and URL parameter testing)
 
 ## How I approached the lab
 
